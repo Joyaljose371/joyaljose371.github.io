@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /backup/
 
 Sitemap: https://joyaljose371.github.io/sitemap.xml
