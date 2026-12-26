@@ -1097,7 +1097,7 @@ h4 {
 .doc-modal {
   position: fixed;
   inset: 0;
-  z-index: 250;
+  z-index: 10050;
   display: none;
   align-items: center;
   justify-content: center;
@@ -1252,6 +1252,10 @@ footer {
   height: 20px !important;
   width: auto !important;
   transform: none !important;
+}
+
+#bmc-wbtn {
+  box-shadow: 0 10px 30px rgba(245, 158, 11, 0.34) !important;
 }
 
 /* ---------- ADD-ON SKILL CARD ---------- */
